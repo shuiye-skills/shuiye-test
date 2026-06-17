@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shuiye Test"
+  short_description: "按功能版本生成、执行并追踪真实测试结果"
+  default_prompt: "使用 $shuiye-test 对比当前功能版本和测试台账，生成或执行缺失测试并报告真实结果。"
